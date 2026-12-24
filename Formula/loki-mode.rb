@@ -1,8 +1,8 @@
 class LokiMode < Formula
   desc "Autonomous coding agent platform CLI for Claude Code, the Claude Agent SDK, opencode, codex and gemini"
   homepage "https://github.com/asklokesh/loki-mode"
-  url "https://github.com/asklokesh/loki-mode/releases/download/v13.57.0/loki-mode-13.57.0.tar.gz"
-  sha256 "4a7af4bbb2e7dffa1ba688b5f6fd40ba0ce0df5625bd92d6836b246fa0d38e50"
+  url "https://github.com/asklokesh/loki-mode/releases/download/v13.58.0/loki-mode-13.58.0.tar.gz"
+  sha256 "c4564f3e7e43b61609daaee0170ed9d5e856d5063b58e1090538984129fa7c9d"
   license "BUSL-1.1"
 
   depends_on "node"
