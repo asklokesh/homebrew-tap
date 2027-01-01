@@ -1,8 +1,8 @@
 class LokiMode < Formula
-  desc "Autonomous coding agent platform CLI for Claude Code, the Claude Agent SDK and opencode"
+  desc "Autonomous coding agent platform CLI for Claude Code, the Claude Agent SDK, opencode and Pi SDK"
   homepage "https://github.com/asklokesh/loki-mode"
-  url "https://github.com/asklokesh/loki-mode/releases/download/v13.151.0/loki-mode-13.151.0.tar.gz"
-  sha256 "7eb8d01d4d0492fb7e5f1492abbc5bf87aa963602790c0a11a4d163987a54a03"
+  url "https://github.com/asklokesh/loki-mode/releases/download/v13.152.0/loki-mode-13.152.0.tar.gz"
+  sha256 "8c833cd9c18677cd0f2d0e7a24f56fa86dddcca83b135575e646b11770f2a697"
   license "BUSL-1.1"
 
   depends_on "node"
@@ -19,6 +19,7 @@ class LokiMode < Formula
       Claude Code: limited, on a stand-in model (missing: a run in a real container (this one ran on the suite's stand-in docker), usage reporting, structured output, case issue-text-is-data (not run)).
       The Claude Agent SDK: limited, on a stand-in model (missing: a run in a real container (this one ran on the suite's stand-in docker), case issue-text-is-data (not run)).
       opencode: limited, on a stand-in model (missing: a run in a real container (this one ran on the suite's stand-in docker), structured output, case issue-text-is-data (not run)).
+      Pi SDK: limited, on a stand-in model (missing: a run in a real container (this one ran on the suite's stand-in docker), structured output, case issue-text-is-data (not run)).
     EOS
   end
 
